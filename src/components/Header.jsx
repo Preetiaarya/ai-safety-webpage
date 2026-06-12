@@ -7,11 +7,10 @@ function Header() {
           </div>
   
           <nav className="nav-links">
-            <a href="#services">Services</a>
-            <a href="#methodology">Methodology</a>
-            <a href="#case-studies">Case Studies</a>
-            <a href="#publications">Publications</a>
-            <a href="#contact">Contact</a>
+            <a href="#services">Tools</a>
+            <a href="#methodology">Blog</a>
+            <a href="#case-studies">Collaborate</a>
+            <a href="#publications">More</a>
           </nav>
         </div>
       </header>
